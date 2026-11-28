@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sasana Studio · Indie games & apps</title>
+<meta name="description" content="Sasana Studio is a small independent studio from Istanbul making games and apps. Now building WORD-PASS, a roguelike word game.">
+<style>
+:root{--paper:#fbfaf6;--ink:#1d1d1f;--muted:#6b6b6b;--line:#e6e2d6;--yel:#ffd23f;--red:#d7263d;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--paper);
+ background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:28px 28px}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.logo{font-weight:800;letter-spacing:.06em;font-size:18px;text-decoration:none}
+.logo span{background:var(--ink);color:var(--paper);padding:2px 8px;margin-right:6px;border-radius:4px}
+nav a{margin-left:18px;text-decoration:none;font-weight:600;font-size:14px;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.hero{padding:56px 0 40px}
+.hero h1{font-size:clamp(34px,6vw,60px);line-height:1.05;margin:0 0 14px;letter-spacing:-.02em}
+.hero h1 mark{background:var(--yel);padding:0 .15em;box-decoration-break:clone}
+.hero p{font-size:19px;color:#3a3a3a;max-width:620px;margin:0}
+.feature{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:28px;box-shadow:6px 6px 0 var(--ink);margin:24px 0 64px}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:99px;border:1.5px solid var(--ink)}
+.tag.hot{background:var(--red);color:#fff;border-color:var(--red)}
+.feature h2{font-size:38px;margin:10px 0 6px;letter-spacing:.02em}
+.feature p{margin:0 0 14px;color:#333}
+.boxes{display:flex;gap:8px;margin:6px 0 16px}
+.boxes b{width:42px;height:50px;border:2px solid var(--ink);border-radius:6px;display:grid;place-items:center;font-size:24px;background:#fff;box-shadow:2px 2px 0 var(--ink)}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:8px;margin-right:8px}
+.btn.alt{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.shot{border:2px solid var(--ink);border-radius:12px;background:#fffdf3;padding:18px;text-align:center}
+.shot svg{width:100%;height:auto;max-width:300px}
+h3.sec{font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 6px;color:var(--muted)}
+h2.sec{font-size:30px;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;margin-bottom:64px}
+.card{background:var(--card);border:1.5px solid var(--ink);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card .art{height:120px;display:grid;place-items:center;border-bottom:1.5px solid var(--ink)}
+.card .art svg{width:64px;height:64px}
+.card .body{padding:14px 16px 18px}
+.card h4{margin:0 0 4px;font-size:18px}
+.card p{margin:0 0 10px;font-size:14px;color:#444}
+.secret{font-style:italic;color:#888!important}
+.meta{display:flex;flex-wrap:wrap;gap:6px}
+.meta span{font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px;background:#f1eee4}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-bottom:64px}
+.about p{margin:0 0 12px}
+footer{border-top:1.5px solid var(--ink);padding:22px 0 40px;font-size:14px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:760px){.feature,.about{grid-template-columns:1fr}.feature h2{font-size:30px}nav a{margin-left:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="/"><span>S</span>SASANA STUDIO</a>
+  <nav><a href="#projects">Projects</a><a href="#about">About</a><a href="mailto:business@sasanastudio.com">Contact</a></nav>
+</header>
+
+<section class="hero">
+  <h1>Small studio.<br><mark>Big, weird ideas.</mark></h1>
+  <p>Sasana Studio is an independent studio from Istanbul. We make games and apps that start in a notebook and end up on your screen.</p>
+</section>
+
+<section class="feature" id="wordpass">
+  <div>
+    <span class="tag hot">Now building</span>
+    <h2>WORD-PASS</h2>
+    <div class="boxes"><b>F</b><b>A</b><b>N</b></div>
+    <p><b>Type any weapon. Beat life's problems.</b> A roguelike word game where every turn gives you empty boxes and you fight everyday enemies — a dying laptop, slow internet, a bad knee, heartbreak — with any word that fits.</p>
+    <p class="muted" style="color:var(--muted);font-size:14px">Android closed beta: December 2026 · Steam: 2027</p>
+    <a class="btn" href="https://www.instagram.com/sasana_studio/">Follow the devlog</a>
+    <a class="btn alt" href="https://docs.google.com/forms/d/e/1FAIpQLSc9zPN1Xv4A7t32Edpnc05MV8-I-ZEICMEIDyvSenLGY7XQkw/viewform" target="_blank" rel="noopener">Join the beta</a>
+  </div>
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="10" width="280" height="200" rx="10" fill="#fff" stroke="#1d1d1f" stroke-width="3"/>
+      <text x="30" y="46" font-family="system-ui" font-weight="800" font-size="20">Bad Laptop</text>
+      <rect x="30" y="58" width="200" height="14" rx="7" fill="#fff" stroke="#1d1d1f" stroke-width="2"/>
+      <rect x="32" y="60" width="140" height="10" rx="5" fill="#d7263d"/>
+      <g font-family="system-ui" font-weight="800" font-size="26" text-anchor="middle">
+        <rect x="62" y="100" width="48" height="56" rx="6" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><text x="86" y="138">F</text>
+        <rect x="126" y="100" width="48" height="56" rx="6" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><text x="150" y="138">A</text>
+        <rect x="190" y="100" width="48" height="56" rx="6" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><text x="214" y="138">N</text>
+      </g>
+      <rect x="45" y="170" width="210" height="26" rx="6" fill="#ffd23f" stroke="#1d1d1f" stroke-width="2"/>
+      <text x="150" y="189" font-family="system-ui" font-weight="800" font-size="13" text-anchor="middle">WEAK SPOT ×2 · STUNNED</text>
+    </svg>
+  </div>
+</section>
+
+<section id="projects">
+  <h3 class="sec">Under development</h3>
+  <h2 class="sec">What else is cooking</h2>
+  <div class="grid">
+    <article class="card"><div class="art" style="background:#efe6ff"><svg viewBox="0 0 64 64"><rect x="6" y="14" width="22" height="36" rx="4" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><rect x="36" y="14" width="22" height="36" rx="4" fill="#7b4ae2" stroke="#1d1d1f" stroke-width="3"/><path d="M28 32h8" stroke="#1d1d1f" stroke-width="3"/></svg></div>
+      <div class="body"><h4>Kelime Zinciri: Düello</h4><p>A fast word-chain duel: play solo or challenge a friend on the same phone.</p><div class="meta"><span>Game</span><span>Android</span><span>Prototype</span></div></div></article>
+    <article class="card"><div class="art" style="background:#e3f1ff"><svg viewBox="0 0 64 64"><rect x="8" y="10" width="20" height="30" rx="3" fill="#fff" stroke="#1d1d1f" stroke-width="3" transform="rotate(-10 18 25)"/><rect x="24" y="12" width="20" height="30" rx="3" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><rect x="40" y="10" width="20" height="30" rx="3" fill="#ffd23f" stroke="#1d1d1f" stroke-width="3" transform="rotate(10 50 25)"/><path d="M20 52h24" stroke="#1d1d1f" stroke-width="3"/></svg></div>
+      <div class="body"><h4>ArenaCoach</h4><p>An intelligent companion that helps players improve their card drafting and strategic decisions.</p><div class="meta"><span>App</span><span>Windows</span><span>Prototype</span></div></div></article>
+    <article class="card"><div class="art" style="background:#e4f6ea"><svg viewBox="0 0 64 64"><rect x="8" y="16" width="48" height="34" rx="6" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><path d="M14 42l10-10 8 6 16-14" fill="none" stroke="#2c8a4a" stroke-width="3"/></svg></div>
+      <div class="body"><h4>SmartWallet AI</h4><p>An intelligent personal finance and market tracking platform.</p><div class="meta"><span>App</span><span>Web · Windows</span><span>In development</span></div></div></article>
+    <article class="card"><div class="art" style="background:#fff1d6"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="20" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><path d="M12 32h40M32 12c8 6 8 34 0 40M32 12c-8 6-8 34 0 40" fill="none" stroke="#1d1d1f" stroke-width="2.5"/><path d="M48 14l6-6M54 14l-6-6" stroke="#d7263d" stroke-width="3"/></svg></div>
+      <div class="body"><h4>SurvivalNET</h4><p class="secret">Top secret. More soon.</p><div class="meta"><span>Coming soon</span></div></div></article>
+    <article class="card"><div class="art" style="background:#e6f3e0"><svg viewBox="0 0 64 64"><rect x="8" y="12" width="48" height="40" rx="4" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><path d="M32 12v40" stroke="#1d1d1f" stroke-width="2.5"/><circle cx="32" cy="32" r="7" fill="none" stroke="#1d1d1f" stroke-width="2.5"/><circle cx="22" cy="24" r="3" fill="#2c8a4a"/><circle cx="44" cy="40" r="3" fill="#d7263d"/></svg></div>
+      <div class="body"><h4>Football Draft 38-0</h4><p>A football drafting game: build your ultimate squad and chase the perfect season.</p><div class="meta"><span>Game</span><span>Android</span><span>Prototype</span></div></div></article>
+    <article class="card"><div class="art" style="background:#ffe3ea"><svg viewBox="0 0 64 64"><rect x="6" y="12" width="30" height="20" rx="8" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><rect x="28" y="30" width="30" height="20" rx="8" fill="#ffd23f" stroke="#1d1d1f" stroke-width="3"/><circle cx="16" cy="22" r="2" fill="#1d1d1f"/><circle cx="26" cy="22" r="2" fill="#1d1d1f"/><circle cx="38" cy="40" r="2" fill="#1d1d1f"/><circle cx="48" cy="40" r="2" fill="#1d1d1f"/></svg></div>
+      <div class="body"><h4>AI Gossip</h4><p class="secret">Top secret. More soon.</p><div class="meta"><span>Coming soon</span></div></div></article>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div>
+    <h3 class="sec">About</h3>
+    <h2 class="sec" style="margin-bottom:12px">Built from a notebook</h2>
+    <p>Most of our ideas begin as pencil sketches. We turn the best ones into playable prototypes, test them with real players early, and keep what's fun.</p>
+  </div>
+  <div>
+    <h3 class="sec">Get in touch</h3>
+    <p>Want to test our games before anyone else? <a href="https://docs.google.com/forms/d/e/1FAIpQLSc9zPN1Xv4A7t32Edpnc05MV8-I-ZEICMEIDyvSenLGY7XQkw/viewform" target="_blank" rel="noopener"><b>Sign up for the WORD-PASS beta</b></a>. Or just say hi:</p>
+    <p><a class="btn" href="mailto:business@sasanastudio.com">business@sasanastudio.com</a></p>
+    <p><a href="https://www.instagram.com/sasana_studio/">Instagram: @sasana_studio</a></p>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 Sasana Studio · Istanbul</span>
+  <span><a href="/privacy">Privacy policy (WORD-PASS)</a></span>
+</footer>
+</div>
+</body>
+</html>
